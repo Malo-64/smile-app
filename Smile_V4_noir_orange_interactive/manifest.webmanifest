@@ -1,9 +1,0 @@
-{
-  "name": "Smile Sport Club",
-  "short_name": "Smile",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#101113",
-  "theme_color": "#111214",
-  "description": "Le défi sportif entre copains"
-}

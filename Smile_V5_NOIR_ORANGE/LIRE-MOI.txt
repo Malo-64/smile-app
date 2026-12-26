@@ -1,0 +1,9 @@
+SMILE V5 - NOIR & ORANGE
+
+Cette version corrige le rendu visuel, le cache du navigateur et une erreur JavaScript qui bloquait le rendu initial du groupe/classement.
+
+IMPORTANT : téléversez les 6 fichiers à la RACINE du dépôt GitHub, au même niveau que le dossier Smile éventuel. Ne téléversez pas le dossier contenant les fichiers : ouvrez-le et sélectionnez directement index.html, style.css, app.js, sw.js, manifest.webmanifest et LIRE-MOI.txt. Acceptez le remplacement des fichiers existants.
+
+Après le commit, attendez quelques minutes, ouvrez le site, faites Ctrl+F5. Si l'ancienne version reste affichée, supprimez l'ancienne application de l'écran d'accueil puis videz les données du site dans Chrome et rechargez.
+
+Les données restent locales à cet appareil. Les comptes, invitations sécurisées, classement synchronisé et notifications nécessitent encore un backend.
